@@ -2,7 +2,7 @@
  "version": 2,
  "pages": {
   "https://www.mallofqatar.com.qa/en/whats-new": {
-   "hash": "a465daa7189479fe5136ac3bb53046ef346dc00b",
+   "hash": "9a23d7a074af373372704bd1b094766cc36c1770",
    "offer_ids": []
   },
   "https://mallofqatar.com.qa/en/events/Gear-Up-Win": {
@@ -30,9 +30,9 @@
    "offer_ids": []
   },
   "https://www.placevendomeqatar.com/en": {
-   "hash": "89414da4c2bf6765eeea5d44e2940a5ccab58d3a",
+   "hash": "0bee91c0769410c540b6c8af6553e78afe9b74de",
    "offer_ids": [
-    "80852b1b49bf7f59"
+    "4c47c17c9c1a29e4"
    ]
   },
   "http://tawarmall.qa/": {
@@ -1019,8 +1019,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "last_checked_at": "2026-11-25 04:54 AST"
+   "last_seen": "2026-11-29",
+   "last_checked_at": "2026-11-29 08:38 AST"
   },
   "e3a5214c4de9061e": {
    "store_name": "Mall promotion",
