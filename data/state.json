@@ -30,9 +30,9 @@
    "offer_ids": []
   },
   "https://www.placevendomeqatar.com/en": {
-   "hash": "5a0989e0a77ee8a87d18272530e96b244b43838e",
+   "hash": "77f81af9d36f7f58ce3141b6bfe17a14b74f075d",
    "offer_ids": [
-    "e05fec033b7f44cb"
+    "e56c7d6badc36e3a"
    ]
   },
   "http://tawarmall.qa/": {
@@ -81,7 +81,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "last_checked_at": "2026-12-04 10:31 AST"
   },
   "f0f3f198817ae60c": {
@@ -119,7 +119,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "last_checked_at": "2026-12-04 10:31 AST"
   },
   "60bf3d430f9a6514": {
@@ -157,7 +157,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "last_checked_at": "2026-12-04 10:31 AST"
   },
   "a7af6d42c86b084b": {
@@ -195,7 +195,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "last_checked_at": "2026-12-04 10:31 AST"
   },
   "9232a6df4f30024d": {
@@ -233,7 +233,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "last_checked_at": "2026-12-04 10:31 AST"
   },
   "39638268d5ba745f": {
@@ -271,7 +271,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "last_checked_at": "2026-12-04 10:31 AST"
   },
   "b41765aa0f77707d": {
@@ -309,7 +309,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "last_checked_at": "2026-12-04 10:31 AST"
   },
   "4b55bc09b1acae73": {
@@ -347,7 +347,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "last_checked_at": "2026-12-04 10:31 AST"
   },
   "bfde9fa5e87df317": {
@@ -385,7 +385,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "last_checked_at": "2026-12-04 10:31 AST"
   },
   "f148102bc4f52b71": {
@@ -423,7 +423,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "last_checked_at": "2026-12-04 10:31 AST"
   },
   "d3d1ae2c1a14b6f9": {
@@ -461,7 +461,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "last_checked_at": "2026-12-04 10:31 AST"
   },
   "990dda28436e9186": {
@@ -499,7 +499,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "last_checked_at": "2026-12-04 10:31 AST"
   },
   "46f607e4520da517": {
@@ -537,7 +537,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "last_checked_at": "2026-12-04 10:31 AST"
   },
   "c7f71e29e4e06710": {
@@ -575,7 +575,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "last_checked_at": "2026-12-04 10:31 AST"
   },
   "5ac0b6cff221cb56": {
@@ -613,49 +613,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "last_checked_at": "2026-12-04 10:31 AST"
-  },
-  "b343f26f1cfda7cd": {
-   "store_name": "Mall promotion",
-   "title": "Shopping Mall in Doha, Qatar | Place Vendôme Opening Soon – 10 am to 11 pm Guest Information العربية Loading 0 % A Destination filled with Joy and happiness Where time stands still",
-   "title_ar": null,
-   "description": "Shopping Mall in Doha, Qatar | Place Vendôme Opening Soon – 10 am to 11 pm Guest Information العربية Loading 0 % A Destination filled with Joy and happiness Where time stands still and the world sparkles When Beauty Blossoms Inside Out Luxury for those who define it A Destination filled with Joy and",
-   "discount_text": "0 %",
-   "promo_code": null,
-   "price": null,
-   "image": null,
-   "products": [
-    "Shopping Mall",
-    "Doha",
-    "Qatar",
-    "Place",
-    "Opening Soon"
-   ],
-   "has_terms": false,
-   "category": "Beauty",
-   "subcategory": "Skincare",
-   "tags": [],
-   "category_confidence": 0.9,
-   "needs_review": false,
-   "category_method": "rule",
-   "start_date": null,
-   "end_date": null,
-   "language": "ar",
-   "source_url": "https://www.placevendomeqatar.com/en",
-   "id": "b343f26f1cfda7cd",
-   "mall_id": "place-vendome",
-   "mall_name": "Place Vendôme Qatar",
-   "seen_sources": [
-    "https://www.placevendomeqatar.com/en"
-   ],
-   "origin": "local_extractor",
-   "fingerprint": "e89087168325b177",
-   "locked_fields": [],
-   "verification": "auto_extracted",
-   "first_seen": "2026-10-14",
-   "last_seen": "2026-11-24",
-   "last_checked_at": "2026-11-24 06:48 AST"
   },
   "7b7bbd1ea1e9a3e8": {
    "store_name": "Mall promotion",
@@ -693,7 +652,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "last_checked_at": "2026-12-02 04:13 AST"
   },
   "65d4d61cd4846868": {
@@ -732,7 +691,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "last_checked_at": "2026-12-02 04:13 AST"
   },
   "4582288a73e524dd": {
@@ -980,6 +939,47 @@
    "first_seen": "2026-11-28",
    "last_seen": "2026-11-29",
    "last_checked_at": "2026-11-28 04:05 AST"
+  },
+  "e56c7d6badc36e3a": {
+   "store_name": "Mall promotion",
+   "title": "Shopping Mall in Doha, Qatar | Place Vendôme Opening Soon – 12 am to 2 am, 10 am to 12 am Guest Information العربية Loading 0 % SCROLL DOWN A Destination filled with Joy and happin",
+   "title_ar": null,
+   "description": "Shopping Mall in Doha, Qatar | Place Vendôme Opening Soon – 12 am to 2 am, 10 am to 12 am Guest Information العربية Loading 0 % SCROLL DOWN A Destination filled with Joy and happiness Where time stands still and the world sparkles When Beauty Blossoms Inside Out Luxury for those who define it A Dest",
+   "discount_text": "0 %",
+   "promo_code": null,
+   "price": null,
+   "image": null,
+   "products": [
+    "Shopping Mall",
+    "Doha",
+    "Qatar",
+    "Place",
+    "Opening Soon"
+   ],
+   "has_terms": false,
+   "category": "Beauty",
+   "subcategory": "Skincare",
+   "tags": [],
+   "category_confidence": 0.9,
+   "needs_review": false,
+   "category_method": "rule",
+   "start_date": null,
+   "end_date": null,
+   "language": "ar",
+   "source_url": "https://www.placevendomeqatar.com/en",
+   "id": "e56c7d6badc36e3a",
+   "mall_id": "place-vendome",
+   "mall_name": "Place Vendôme Qatar",
+   "seen_sources": [
+    "https://www.placevendomeqatar.com/en"
+   ],
+   "origin": "local_extractor",
+   "fingerprint": "88243bf50636aba8",
+   "locked_fields": [],
+   "verification": "auto_extracted",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05",
+   "last_checked_at": "2026-12-05 09:00 AST"
   }
  },
  "classifications": {
@@ -1208,6 +1208,14 @@
    "needs_review": false
   },
   "13ba651119a7deab2686": {
+   "category": "Beauty",
+   "subcategory": "Skincare",
+   "tags": [],
+   "confidence": 0.9,
+   "method": "rule",
+   "needs_review": false
+  },
+  "aaf990d8465e456f150f": {
    "category": "Beauty",
    "subcategory": "Skincare",
    "tags": [],
