@@ -2,11 +2,22 @@
  "version": 2,
  "pages": {
   "https://www.mallofqatar.com.qa/en/whats-new": {
-   "hash": "d01bd3a88a26a9a7bcdbbb96bbf6e6c7a0087097",
-   "offer_ids": []
+   "hash": "a465218eb4372f12e1fb38ba271b3ef853c7ff5c",
+   "offer_ids": [
+    "a6d70d5c8816ecfa",
+    "89672afb9a708c28",
+    "99176b60e6b9ffa4",
+    "c46f0941d653cbeb",
+    "436b46e97e7003b5",
+    "bdc22bd9885b0e98",
+    "4d6b9a5d82480619",
+    "e92046b45934e0df",
+    "0996925c143a3fa7",
+    "2036dbfb7b6722b1"
+   ]
   },
   "https://mallofqatar.com.qa/en/events/Gear-Up-Win": {
-   "hash": "fe2f13d68dec6c40208eed71caf72c2ea7663edd",
+   "hash": "7b6eabd2191ca1d62b4eda56d0f0d414c39dc873",
    "offer_ids": [
     "d11212d810a95b66",
     "f0f3f198817ae60c",
@@ -30,9 +41,9 @@
    "offer_ids": []
   },
   "https://www.placevendomeqatar.com/en": {
-   "hash": "0bee91c0769410c540b6c8af6553e78afe9b74de",
+   "hash": "07e598919852598b1078e14ed37f302caef7d010",
    "offer_ids": [
-    "4c47c17c9c1a29e4"
+    "4582288a73e524dd"
    ]
   },
   "http://tawarmall.qa/": {
@@ -82,7 +93,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-08",
-   "last_checked_at": "2026-12-07 09:14 AST"
+   "last_checked_at": "2026-12-08 20:39 AST"
   },
   "f0f3f198817ae60c": {
    "store_name": "Mall promotion",
@@ -120,7 +131,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-08",
-   "last_checked_at": "2026-12-07 09:14 AST"
+   "last_checked_at": "2026-12-08 20:39 AST"
   },
   "60bf3d430f9a6514": {
    "store_name": "Mall promotion",
@@ -158,7 +169,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-08",
-   "last_checked_at": "2026-12-07 09:14 AST"
+   "last_checked_at": "2026-12-08 20:39 AST"
   },
   "a7af6d42c86b084b": {
    "store_name": "Mall promotion",
@@ -196,7 +207,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-08",
-   "last_checked_at": "2026-12-07 09:14 AST"
+   "last_checked_at": "2026-12-08 20:39 AST"
   },
   "9232a6df4f30024d": {
    "store_name": "Mall promotion",
@@ -234,7 +245,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-08",
-   "last_checked_at": "2026-12-07 09:14 AST"
+   "last_checked_at": "2026-12-08 20:39 AST"
   },
   "39638268d5ba745f": {
    "store_name": "Mall promotion",
@@ -272,7 +283,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-08",
-   "last_checked_at": "2026-12-07 09:14 AST"
+   "last_checked_at": "2026-12-08 20:39 AST"
   },
   "b41765aa0f77707d": {
    "store_name": "Mall promotion",
@@ -310,7 +321,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-08",
-   "last_checked_at": "2026-12-07 09:14 AST"
+   "last_checked_at": "2026-12-08 20:39 AST"
   },
   "4b55bc09b1acae73": {
    "store_name": "Mall promotion",
@@ -348,7 +359,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-08",
-   "last_checked_at": "2026-12-07 09:14 AST"
+   "last_checked_at": "2026-12-08 20:39 AST"
   },
   "bfde9fa5e87df317": {
    "store_name": "Carrefour",
@@ -386,7 +397,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-08",
-   "last_checked_at": "2026-12-07 09:14 AST"
+   "last_checked_at": "2026-12-08 20:39 AST"
   },
   "f148102bc4f52b71": {
    "store_name": "Carrefour",
@@ -424,7 +435,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-08",
-   "last_checked_at": "2026-12-07 09:14 AST"
+   "last_checked_at": "2026-12-08 20:39 AST"
   },
   "d3d1ae2c1a14b6f9": {
    "store_name": "Mall promotion",
@@ -462,7 +473,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-08",
-   "last_checked_at": "2026-12-07 09:14 AST"
+   "last_checked_at": "2026-12-08 20:39 AST"
   },
   "990dda28436e9186": {
    "store_name": "Mall promotion",
@@ -500,7 +511,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-08",
-   "last_checked_at": "2026-12-07 09:14 AST"
+   "last_checked_at": "2026-12-08 20:39 AST"
   },
   "46f607e4520da517": {
    "store_name": "Mall promotion",
@@ -538,7 +549,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-08",
-   "last_checked_at": "2026-12-07 09:14 AST"
+   "last_checked_at": "2026-12-08 20:39 AST"
   },
   "c7f71e29e4e06710": {
    "store_name": "Mall promotion",
@@ -576,7 +587,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-08",
-   "last_checked_at": "2026-12-07 09:14 AST"
+   "last_checked_at": "2026-12-08 20:39 AST"
   },
   "5ac0b6cff221cb56": {
    "store_name": "Carrefour",
@@ -614,7 +625,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-08",
-   "last_checked_at": "2026-12-07 09:14 AST"
+   "last_checked_at": "2026-12-08 20:39 AST"
   },
   "7b7bbd1ea1e9a3e8": {
    "store_name": "Mall promotion",
@@ -732,8 +743,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-06",
-   "last_checked_at": "2026-12-06 18:15 AST"
+   "last_seen": "2026-12-08",
+   "last_checked_at": "2026-12-08 20:39 AST"
   },
   "4c47c17c9c1a29e4": {
    "store_name": "Mall promotion",
@@ -939,6 +950,413 @@
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05",
    "last_checked_at": "2026-12-05 09:00 AST"
+  },
+  "a6d70d5c8816ecfa": {
+   "store_name": "Mall promotion",
+   "title": "Past Events Sales & Offers Mega Sale",
+   "title_ar": null,
+   "description": "Past Events Sales & Offers Mega Sale",
+   "discount_text": null,
+   "promo_code": null,
+   "price": null,
+   "image": null,
+   "products": [
+    "Past Events Sales",
+    "Offers Mega Sale"
+   ],
+   "has_terms": false,
+   "category": "Retail",
+   "subcategory": "Department Store",
+   "tags": [],
+   "category_confidence": 0.35,
+   "needs_review": true,
+   "category_method": "rule",
+   "start_date": null,
+   "end_date": null,
+   "language": "en",
+   "source_url": "https://www.mallofqatar.com.qa/en/whats-new",
+   "id": "a6d70d5c8816ecfa",
+   "mall_id": "mall-of-qatar",
+   "mall_name": "Mall of Qatar",
+   "seen_sources": [
+    "https://www.mallofqatar.com.qa/en/whats-new"
+   ],
+   "origin": "local_extractor",
+   "fingerprint": "6fa59400d42f56be",
+   "locked_fields": [],
+   "verification": "auto_extracted",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "last_checked_at": "2026-12-08 20:39 AST"
+  },
+  "89672afb9a708c28": {
+   "store_name": "Mall promotion",
+   "title": "Mega Sale Oct 28 – Oct 31, 2026 Mall of Qatar · 28–31 October 2026 Mega Sale Is Back 20–80% OFF 120+ Brands 4 Days Only Open Until 2:00 AM · Thu & Fri Mega Sale Is Back at Mall of",
+   "title_ar": null,
+   "description": "Mega Sale Oct 28 – Oct 31, 2026 Mall of Qatar · 28–31 October 2026 Mega Sale Is Back 20–80% OFF 120+ Brands 4 Days Only Open Until 2:00 AM · Thu & Fri Mega Sale Is Back at Mall of Qatar: Over 120 Brands and Up to 80% Off The Mega Sale returns to Mall of Qatar for four…",
+   "discount_text": "80% OFF",
+   "promo_code": null,
+   "price": null,
+   "image": null,
+   "products": [
+    "Mega Sale Oct",
+    "Oct",
+    "Mall",
+    "Qatar",
+    "October"
+   ],
+   "has_terms": false,
+   "category": "Retail",
+   "subcategory": "Department Store",
+   "tags": [],
+   "category_confidence": 0.35,
+   "needs_review": true,
+   "category_method": "rule",
+   "start_date": null,
+   "end_date": null,
+   "language": "en",
+   "source_url": "https://www.mallofqatar.com.qa/en/whats-new",
+   "id": "89672afb9a708c28",
+   "mall_id": "mall-of-qatar",
+   "mall_name": "Mall of Qatar",
+   "seen_sources": [
+    "https://www.mallofqatar.com.qa/en/whats-new"
+   ],
+   "origin": "local_extractor",
+   "fingerprint": "ff3e304cc695d8a9",
+   "locked_fields": [],
+   "verification": "auto_extracted",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "last_checked_at": "2026-12-08 20:39 AST"
+  },
+  "99176b60e6b9ffa4": {
+   "store_name": "Mall promotion",
+   "title": "Oct 28 – Oct 31, 2026 Mall of Qatar · 28–31 October 2026 Mega Sale Is Back 20–80% OFF 120+ Brands 4 Days Only Open Until 2:00 AM · Thu & Fri Mega Sale Is Back at Mall of Qatar: Ove",
+   "title_ar": null,
+   "description": "Oct 28 – Oct 31, 2026 Mall of Qatar · 28–31 October 2026 Mega Sale Is Back 20–80% OFF 120+ Brands 4 Days Only Open Until 2:00 AM · Thu & Fri Mega Sale Is Back at Mall of Qatar: Over 120 Brands and Up to 80% Off The Mega Sale returns to Mall of Qatar for four… Read More",
+   "discount_text": "80% OFF",
+   "promo_code": null,
+   "price": null,
+   "image": null,
+   "products": [
+    "Oct",
+    "Mall",
+    "Qatar",
+    "October",
+    "Mega Sale Is Back"
+   ],
+   "has_terms": false,
+   "category": "Retail",
+   "subcategory": "Department Store",
+   "tags": [],
+   "category_confidence": 0.35,
+   "needs_review": true,
+   "category_method": "rule",
+   "start_date": null,
+   "end_date": null,
+   "language": "en",
+   "source_url": "https://www.mallofqatar.com.qa/en/whats-new",
+   "id": "99176b60e6b9ffa4",
+   "mall_id": "mall-of-qatar",
+   "mall_name": "Mall of Qatar",
+   "seen_sources": [
+    "https://www.mallofqatar.com.qa/en/whats-new"
+   ],
+   "origin": "local_extractor",
+   "fingerprint": "506c52c692978bf9",
+   "locked_fields": [],
+   "verification": "auto_extracted",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "last_checked_at": "2026-12-08 20:39 AST"
+  },
+  "c46f0941d653cbeb": {
+   "store_name": "Mall promotion",
+   "title": "Oct 10 – Oct 10, 2026 MOQ Pink Run | Run For A Cause 3rd Edition MOQ Pink Run Run for a cause. Join us in supporting breast cancer awareness and celebrating the strength of survivo",
+   "title_ar": null,
+   "description": "Oct 10 – Oct 10, 2026 MOQ Pink Run | Run For A Cause 3rd Edition MOQ Pink Run Run for a cause. Join us in supporting breast cancer awareness and celebrating the strength of survivors. Register for Free The MOQ Pink Run is Back Join us to support breast cancer… Read More",
+   "discount_text": "Free",
+   "promo_code": null,
+   "price": null,
+   "image": null,
+   "products": [
+    "Oct",
+    "MOQ Pink Run",
+    "Run For A Cause",
+    "Edition MOQ Pink Run",
+    "Run"
+   ],
+   "has_terms": false,
+   "category": "Other",
+   "subcategory": "Uncategorized",
+   "tags": [],
+   "category_confidence": 0.15,
+   "needs_review": true,
+   "category_method": "rule",
+   "start_date": null,
+   "end_date": null,
+   "language": "en",
+   "source_url": "https://www.mallofqatar.com.qa/en/whats-new",
+   "id": "c46f0941d653cbeb",
+   "mall_id": "mall-of-qatar",
+   "mall_name": "Mall of Qatar",
+   "seen_sources": [
+    "https://www.mallofqatar.com.qa/en/whats-new"
+   ],
+   "origin": "local_extractor",
+   "fingerprint": "c00d11e9d49c66a5",
+   "locked_fields": [],
+   "verification": "auto_extracted",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "last_checked_at": "2026-12-08 20:39 AST"
+  },
+  "436b46e97e7003b5": {
+   "store_name": "Mall promotion",
+   "title": "Read More Sales & Offers Mega Sale at Mall of Qatar: Up to 80% Off",
+   "title_ar": null,
+   "description": "Read More Sales & Offers Mega Sale at Mall of Qatar: Up to 80% Off",
+   "discount_text": "Up to 80% Off",
+   "promo_code": null,
+   "price": null,
+   "image": null,
+   "products": [
+    "Read More Sales",
+    "Offers Mega Sale",
+    "Mall",
+    "Qatar",
+    "Off"
+   ],
+   "has_terms": false,
+   "category": "Retail",
+   "subcategory": "Department Store",
+   "tags": [],
+   "category_confidence": 0.35,
+   "needs_review": true,
+   "category_method": "rule",
+   "start_date": null,
+   "end_date": null,
+   "language": "en",
+   "source_url": "https://www.mallofqatar.com.qa/en/whats-new",
+   "id": "436b46e97e7003b5",
+   "mall_id": "mall-of-qatar",
+   "mall_name": "Mall of Qatar",
+   "seen_sources": [
+    "https://www.mallofqatar.com.qa/en/whats-new"
+   ],
+   "origin": "local_extractor",
+   "fingerprint": "14c96d2cfb8e093f",
+   "locked_fields": [],
+   "verification": "auto_extracted",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "last_checked_at": "2026-12-08 20:39 AST"
+  },
+  "bdc22bd9885b0e98": {
+   "store_name": "Mall promotion",
+   "title": "Mega Sale at Mall of Qatar: Up to 80% Off Aug 26 – Aug 29, 2026 Mall of Qatar Mega Sale 20% – 80% OFF 26 – 29 August 4 days only 85 participating stores Four days. One mall. The de",
+   "title_ar": null,
+   "description": "Mega Sale at Mall of Qatar: Up to 80% Off Aug 26 – Aug 29, 2026 Mall of Qatar Mega Sale 20% – 80% OFF 26 – 29 August 4 days only 85 participating stores Four days. One mall. The deepest discounts of the season. 20–80% off across the mall 85 participating stores 4 days · 26–29 Aug 1 trip · Al Rayyan",
+   "discount_text": "Up to 80% Off",
+   "promo_code": null,
+   "price": null,
+   "image": null,
+   "products": [
+    "Mega Sale",
+    "Mall",
+    "Qatar",
+    "Off Aug",
+    "Aug"
+   ],
+   "has_terms": false,
+   "category": "Retail",
+   "subcategory": "Department Store",
+   "tags": [],
+   "category_confidence": 0.35,
+   "needs_review": true,
+   "category_method": "rule",
+   "start_date": null,
+   "end_date": null,
+   "language": "en",
+   "source_url": "https://www.mallofqatar.com.qa/en/whats-new",
+   "id": "bdc22bd9885b0e98",
+   "mall_id": "mall-of-qatar",
+   "mall_name": "Mall of Qatar",
+   "seen_sources": [
+    "https://www.mallofqatar.com.qa/en/whats-new"
+   ],
+   "origin": "local_extractor",
+   "fingerprint": "ed45c0bfe1f0d690",
+   "locked_fields": [],
+   "verification": "auto_extracted",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "last_checked_at": "2026-12-08 20:39 AST"
+  },
+  "4d6b9a5d82480619": {
+   "store_name": "Mall promotion",
+   "title": "Aug 26 – Aug 29, 2026 Mall of Qatar Mega Sale 20% – 80% OFF 26 – 29 August 4 days only 85 participating stores Four days. One mall. The deepest discounts of the season. 20–80% off",
+   "title_ar": null,
+   "description": "Aug 26 – Aug 29, 2026 Mall of Qatar Mega Sale 20% – 80% OFF 26 – 29 August 4 days only 85 participating stores Four days. One mall. The deepest discounts of the season. 20–80% off across the mall 85 participating stores 4 days · 26–29 Aug 1 trip · Al Rayyan The… Read More",
+   "discount_text": "20%",
+   "promo_code": null,
+   "price": null,
+   "image": null,
+   "products": [
+    "Aug",
+    "Mall",
+    "Qatar Mega Sale",
+    "OFF",
+    "August"
+   ],
+   "has_terms": false,
+   "category": "Retail",
+   "subcategory": "Department Store",
+   "tags": [],
+   "category_confidence": 0.35,
+   "needs_review": true,
+   "category_method": "rule",
+   "start_date": null,
+   "end_date": null,
+   "language": "en",
+   "source_url": "https://www.mallofqatar.com.qa/en/whats-new",
+   "id": "4d6b9a5d82480619",
+   "mall_id": "mall-of-qatar",
+   "mall_name": "Mall of Qatar",
+   "seen_sources": [
+    "https://www.mallofqatar.com.qa/en/whats-new"
+   ],
+   "origin": "local_extractor",
+   "fingerprint": "dfb0e348d131b374",
+   "locked_fields": [],
+   "verification": "auto_extracted",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "last_checked_at": "2026-12-08 20:39 AST"
+  },
+  "e92046b45934e0df": {
+   "store_name": "Mall promotion",
+   "title": "Entertainment Back-to-School Offer at KidzMondo Doha – Adults Enter Free This August Aug 01 – Aug 31, 2026 Back to School Offer Adults Go Free! Bring the whole family to KidzMondo",
+   "title_ar": null,
+   "description": "Entertainment Back-to-School Offer at KidzMondo Doha – Adults Enter Free This August Aug 01 – Aug 31, 2026 Back to School Offer Adults Go Free! Bring the whole family to KidzMondo Doha at Mall of Qatar — kids play, parents enter free. Adult Ticket QAR 90 → FREE Offer Period 1 – 31 August 2026 Book o",
+   "discount_text": "Free",
+   "promo_code": null,
+   "price": "90",
+   "image": null,
+   "products": [
+    "Entertainment Back-to-School Offer",
+    "KidzMondo Doha",
+    "Adults Enter Free This",
+    "August Aug",
+    "Aug"
+   ],
+   "has_terms": false,
+   "category": "Other",
+   "subcategory": "Uncategorized",
+   "tags": [],
+   "category_confidence": 0.15,
+   "needs_review": true,
+   "category_method": "rule",
+   "start_date": null,
+   "end_date": null,
+   "language": "en",
+   "source_url": "https://www.mallofqatar.com.qa/en/whats-new",
+   "id": "e92046b45934e0df",
+   "mall_id": "mall-of-qatar",
+   "mall_name": "Mall of Qatar",
+   "seen_sources": [
+    "https://www.mallofqatar.com.qa/en/whats-new"
+   ],
+   "origin": "local_extractor",
+   "fingerprint": "b5d1acd608e36f4b",
+   "locked_fields": [],
+   "verification": "auto_extracted",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "last_checked_at": "2026-12-08 20:39 AST"
+  },
+  "0996925c143a3fa7": {
+   "store_name": "Mall promotion",
+   "title": "Aug 01 – Aug 31, 2026 Back to School Offer Adults Go Free! Bring the whole family to KidzMondo Doha at Mall of Qatar — kids play, parents enter free. Adult Ticket QAR 90 → FREE Off",
+   "title_ar": null,
+   "description": "Aug 01 – Aug 31, 2026 Back to School Offer Adults Go Free! Bring the whole family to KidzMondo Doha at Mall of Qatar — kids play, parents enter free. Adult Ticket QAR 90 → FREE Offer Period 1 – 31 August 2026 Book on WhatsApp → School is almost back — the fun… Read More Sales & Offers",
+   "discount_text": "Free",
+   "promo_code": null,
+   "price": "90",
+   "image": null,
+   "products": [
+    "Aug",
+    "Back",
+    "School Offer Adults Go",
+    "Free",
+    "Bring"
+   ],
+   "has_terms": false,
+   "category": "Other",
+   "subcategory": "Uncategorized",
+   "tags": [],
+   "category_confidence": 0.15,
+   "needs_review": true,
+   "category_method": "rule",
+   "start_date": null,
+   "end_date": null,
+   "language": "en",
+   "source_url": "https://www.mallofqatar.com.qa/en/whats-new",
+   "id": "0996925c143a3fa7",
+   "mall_id": "mall-of-qatar",
+   "mall_name": "Mall of Qatar",
+   "seen_sources": [
+    "https://www.mallofqatar.com.qa/en/whats-new"
+   ],
+   "origin": "local_extractor",
+   "fingerprint": "941c7c51528f6882",
+   "locked_fields": [],
+   "verification": "auto_extracted",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "last_checked_at": "2026-12-08 20:39 AST"
+  },
+  "2036dbfb7b6722b1": {
+   "store_name": "Mall promotion",
+   "title": "Jul 23 – Aug 01, 2026 Mall of Qatar Presents Into The Jungle Show An Immersive Forest Experience for the Whole Family July 23 – August 1, 2026 🕐 5:30 • 7:00 • 8:30 PM 📍 Oasis Stage",
+   "title_ar": null,
+   "description": "Jul 23 – Aug 01, 2026 Mall of Qatar Presents Into The Jungle Show An Immersive Forest Experience for the Whole Family July 23 – August 1, 2026 🕐 5:30 • 7:00 • 8:30 PM 📍 Oasis Stage 🎟️ Free Admission Step Into the Wild A Mystical Rainforest, Right in the… Read More",
+   "discount_text": "Free",
+   "promo_code": null,
+   "price": null,
+   "image": null,
+   "products": [
+    "Jul",
+    "Aug",
+    "Mall",
+    "Qatar Presents Into The",
+    "Jungle Show An Immersive"
+   ],
+   "has_terms": false,
+   "category": "Other",
+   "subcategory": "Uncategorized",
+   "tags": [],
+   "category_confidence": 0.15,
+   "needs_review": true,
+   "category_method": "rule",
+   "start_date": null,
+   "end_date": null,
+   "language": "en",
+   "source_url": "https://www.mallofqatar.com.qa/en/whats-new",
+   "id": "2036dbfb7b6722b1",
+   "mall_id": "mall-of-qatar",
+   "mall_name": "Mall of Qatar",
+   "seen_sources": [
+    "https://www.mallofqatar.com.qa/en/whats-new"
+   ],
+   "origin": "local_extractor",
+   "fingerprint": "fac48e45b7f580ca",
+   "locked_fields": [],
+   "verification": "auto_extracted",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "last_checked_at": "2026-12-08 20:39 AST"
   }
  },
  "classifications": {
@@ -1181,6 +1599,86 @@
    "confidence": 0.9,
    "method": "rule",
    "needs_review": false
+  },
+  "9be86d026f823002b0ce": {
+   "category": "Retail",
+   "subcategory": "Department Store",
+   "tags": [],
+   "confidence": 0.35,
+   "method": "rule",
+   "needs_review": true
+  },
+  "86c924997afbd9386c49": {
+   "category": "Retail",
+   "subcategory": "Department Store",
+   "tags": [],
+   "confidence": 0.35,
+   "method": "rule",
+   "needs_review": true
+  },
+  "5214be188206c6f65aa9": {
+   "category": "Retail",
+   "subcategory": "Department Store",
+   "tags": [],
+   "confidence": 0.35,
+   "method": "rule",
+   "needs_review": true
+  },
+  "e9294c72d8009ceff29b": {
+   "category": "Other",
+   "subcategory": "Uncategorized",
+   "tags": [],
+   "confidence": 0.15,
+   "method": "rule",
+   "needs_review": true
+  },
+  "c100320c32d15c922af5": {
+   "category": "Retail",
+   "subcategory": "Department Store",
+   "tags": [],
+   "confidence": 0.35,
+   "method": "rule",
+   "needs_review": true
+  },
+  "1b5ecf80ec30eced2de5": {
+   "category": "Retail",
+   "subcategory": "Department Store",
+   "tags": [],
+   "confidence": 0.35,
+   "method": "rule",
+   "needs_review": true
+  },
+  "0172a22e62dba7ee6e25": {
+   "category": "Retail",
+   "subcategory": "Department Store",
+   "tags": [],
+   "confidence": 0.35,
+   "method": "rule",
+   "needs_review": true
+  },
+  "088044041da2072f3c33": {
+   "category": "Other",
+   "subcategory": "Uncategorized",
+   "tags": [],
+   "confidence": 0.15,
+   "method": "rule",
+   "needs_review": true
+  },
+  "83615e5b43cff48ee258": {
+   "category": "Other",
+   "subcategory": "Uncategorized",
+   "tags": [],
+   "confidence": 0.15,
+   "method": "rule",
+   "needs_review": true
+  },
+  "f7f4901cbc281036d705": {
+   "category": "Other",
+   "subcategory": "Uncategorized",
+   "tags": [],
+   "confidence": 0.15,
+   "method": "rule",
+   "needs_review": true
   }
  }
 }
