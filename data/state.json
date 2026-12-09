@@ -41,9 +41,9 @@
    "offer_ids": []
   },
   "https://www.placevendomeqatar.com/en": {
-   "hash": "aee5b2b058a78172a9cdbd6a498017afe476c428",
+   "hash": "07e598919852598b1078e14ed37f302caef7d010",
    "offer_ids": [
-    "4c47c17c9c1a29e4"
+    "4582288a73e524dd"
    ]
   },
   "http://tawarmall.qa/": {
@@ -743,8 +743,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-08",
-   "last_checked_at": "2026-12-08 20:39 AST"
+   "last_seen": "2026-12-09",
+   "last_checked_at": "2026-12-09 22:58 AST"
   },
   "4c47c17c9c1a29e4": {
    "store_name": "Mall promotion",
