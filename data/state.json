@@ -2,7 +2,7 @@
  "version": 2,
  "pages": {
   "https://www.mallofqatar.com.qa/en/whats-new": {
-   "hash": "235b68a9b6220fefa29f8e913716713e42b19c1b",
+   "hash": "dfd8d1b21b5a388f6b8201217de53d93e06e9f20",
    "offer_ids": [
     "a6d70d5c8816ecfa",
     "89672afb9a708c28",
@@ -41,9 +41,9 @@
    "offer_ids": []
   },
   "https://www.placevendomeqatar.com/en": {
-   "hash": "c8e4feaa8a4c056dcda3687c1b20d7398fb16baa",
+   "hash": "dfb2258c9e63fd7a005c76be596fcae31b0353f7",
    "offer_ids": [
-    "ef2fc45a1c9529b4"
+    "a1077a9d5b94018a"
    ]
   },
   "http://tawarmall.qa/": {
@@ -92,7 +92,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 16:00 AST"
   },
   "f0f3f198817ae60c": {
@@ -130,7 +130,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 16:00 AST"
   },
   "60bf3d430f9a6514": {
@@ -168,7 +168,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 16:00 AST"
   },
   "a7af6d42c86b084b": {
@@ -206,7 +206,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 16:00 AST"
   },
   "9232a6df4f30024d": {
@@ -244,7 +244,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 16:00 AST"
   },
   "39638268d5ba745f": {
@@ -282,7 +282,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 16:00 AST"
   },
   "b41765aa0f77707d": {
@@ -320,7 +320,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 16:00 AST"
   },
   "4b55bc09b1acae73": {
@@ -358,7 +358,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 16:00 AST"
   },
   "bfde9fa5e87df317": {
@@ -396,7 +396,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 16:00 AST"
   },
   "f148102bc4f52b71": {
@@ -434,7 +434,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 16:00 AST"
   },
   "d3d1ae2c1a14b6f9": {
@@ -472,7 +472,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 16:00 AST"
   },
   "990dda28436e9186": {
@@ -510,7 +510,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 16:00 AST"
   },
   "46f607e4520da517": {
@@ -548,7 +548,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 16:00 AST"
   },
   "c7f71e29e4e06710": {
@@ -586,7 +586,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 16:00 AST"
   },
   "5ac0b6cff221cb56": {
@@ -624,7 +624,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 16:00 AST"
   },
   "7b7bbd1ea1e9a3e8": {
@@ -663,7 +663,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-02 04:13 AST"
   },
   "65d4d61cd4846868": {
@@ -702,7 +702,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-02 04:13 AST"
   },
   "4582288a73e524dd": {
@@ -986,8 +986,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
-   "last_checked_at": "2026-12-10 16:00 AST"
+   "last_seen": "2026-12-11",
+   "last_checked_at": "2026-12-11 11:53 AST"
   },
   "89672afb9a708c28": {
    "store_name": "Mall promotion",
@@ -1027,8 +1027,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
-   "last_checked_at": "2026-12-10 16:00 AST"
+   "last_seen": "2026-12-11",
+   "last_checked_at": "2026-12-11 11:53 AST"
   },
   "99176b60e6b9ffa4": {
    "store_name": "Mall promotion",
@@ -1068,8 +1068,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
-   "last_checked_at": "2026-12-10 16:00 AST"
+   "last_seen": "2026-12-11",
+   "last_checked_at": "2026-12-11 11:53 AST"
   },
   "c46f0941d653cbeb": {
    "store_name": "Mall promotion",
@@ -1109,8 +1109,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
-   "last_checked_at": "2026-12-10 16:00 AST"
+   "last_seen": "2026-12-11",
+   "last_checked_at": "2026-12-11 11:53 AST"
   },
   "436b46e97e7003b5": {
    "store_name": "Mall promotion",
@@ -1150,8 +1150,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
-   "last_checked_at": "2026-12-10 16:00 AST"
+   "last_seen": "2026-12-11",
+   "last_checked_at": "2026-12-11 11:53 AST"
   },
   "bdc22bd9885b0e98": {
    "store_name": "Mall promotion",
@@ -1191,8 +1191,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
-   "last_checked_at": "2026-12-10 16:00 AST"
+   "last_seen": "2026-12-11",
+   "last_checked_at": "2026-12-11 11:53 AST"
   },
   "4d6b9a5d82480619": {
    "store_name": "Mall promotion",
@@ -1232,8 +1232,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
-   "last_checked_at": "2026-12-10 16:00 AST"
+   "last_seen": "2026-12-11",
+   "last_checked_at": "2026-12-11 11:53 AST"
   },
   "e92046b45934e0df": {
    "store_name": "Mall promotion",
@@ -1273,8 +1273,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
-   "last_checked_at": "2026-12-10 16:00 AST"
+   "last_seen": "2026-12-11",
+   "last_checked_at": "2026-12-11 11:53 AST"
   },
   "0996925c143a3fa7": {
    "store_name": "Mall promotion",
@@ -1314,8 +1314,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
-   "last_checked_at": "2026-12-10 16:00 AST"
+   "last_seen": "2026-12-11",
+   "last_checked_at": "2026-12-11 11:53 AST"
   },
   "2036dbfb7b6722b1": {
    "store_name": "Mall promotion",
@@ -1355,8 +1355,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
-   "last_checked_at": "2026-12-10 16:00 AST"
+   "last_seen": "2026-12-11",
+   "last_checked_at": "2026-12-11 11:53 AST"
   },
   "ef2fc45a1c9529b4": {
    "store_name": "Mall promotion",
@@ -1398,6 +1398,47 @@
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
    "last_checked_at": "2026-12-10 16:00 AST"
+  },
+  "a1077a9d5b94018a": {
+   "store_name": "Mall promotion",
+   "title": "Shopping Mall in Doha, Qatar | Place Vendôme Opening Soon – 10 am to 11:30 am, 1 pm to 12 am Guest Information العربية Loading 0 % SCROLL DOWN A Destination filled with Joy and hap",
+   "title_ar": null,
+   "description": "Shopping Mall in Doha, Qatar | Place Vendôme Opening Soon – 10 am to 11:30 am, 1 pm to 12 am Guest Information العربية Loading 0 % SCROLL DOWN A Destination filled with Joy and happiness Where time stands still and the world sparkles When Beauty Blossoms Inside Out Luxury for those who define it A D",
+   "discount_text": "0 %",
+   "promo_code": null,
+   "price": null,
+   "image": null,
+   "products": [
+    "Shopping Mall",
+    "Doha",
+    "Qatar",
+    "Place",
+    "Opening Soon"
+   ],
+   "has_terms": false,
+   "category": "Beauty",
+   "subcategory": "Skincare",
+   "tags": [],
+   "category_confidence": 0.9,
+   "needs_review": false,
+   "category_method": "rule",
+   "start_date": null,
+   "end_date": null,
+   "language": "ar",
+   "source_url": "https://www.placevendomeqatar.com/en",
+   "id": "a1077a9d5b94018a",
+   "mall_id": "place-vendome",
+   "mall_name": "Place Vendôme Qatar",
+   "seen_sources": [
+    "https://www.placevendomeqatar.com/en"
+   ],
+   "origin": "local_extractor",
+   "fingerprint": "978a063bb395e61b",
+   "locked_fields": [],
+   "verification": "auto_extracted",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "last_checked_at": "2026-12-11 11:53 AST"
   }
  },
  "classifications": {
@@ -1722,6 +1763,14 @@
    "needs_review": true
   },
   "bfe83226450635de371c": {
+   "category": "Beauty",
+   "subcategory": "Skincare",
+   "tags": [],
+   "confidence": 0.9,
+   "method": "rule",
+   "needs_review": false
+  },
+  "822eec5572e7082c09d9": {
    "category": "Beauty",
    "subcategory": "Skincare",
    "tags": [],
