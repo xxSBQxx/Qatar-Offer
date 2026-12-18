@@ -17,7 +17,7 @@
    ]
   },
   "https://mallofqatar.com.qa/en/events/Gear-Up-Win": {
-   "hash": "12c0e7a8ee0e62c0ebfad47bfb2aa5e8e1698cfc",
+   "hash": "63c31ccc0084c3cd47cdce719dc4369f3f616cad",
    "offer_ids": [
     "d11212d810a95b66",
     "f0f3f198817ae60c",
@@ -41,9 +41,9 @@
    "offer_ids": []
   },
   "https://www.placevendomeqatar.com/en": {
-   "hash": "dfb2258c9e63fd7a005c76be596fcae31b0353f7",
+   "hash": "db12a9e904d24929d16e6ae4cd7587f34d895501",
    "offer_ids": [
-    "a1077a9d5b94018a"
+    "088583b9029d3f99"
    ]
   },
   "http://tawarmall.qa/": {
@@ -93,7 +93,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-18",
-   "last_checked_at": "2026-12-18 14:59 AST"
+   "last_checked_at": "2026-12-18 20:36 AST"
   },
   "f0f3f198817ae60c": {
    "store_name": "Mall promotion",
@@ -131,7 +131,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-18",
-   "last_checked_at": "2026-12-18 14:59 AST"
+   "last_checked_at": "2026-12-18 20:36 AST"
   },
   "60bf3d430f9a6514": {
    "store_name": "Mall promotion",
@@ -169,7 +169,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-18",
-   "last_checked_at": "2026-12-18 14:59 AST"
+   "last_checked_at": "2026-12-18 20:36 AST"
   },
   "a7af6d42c86b084b": {
    "store_name": "Mall promotion",
@@ -207,7 +207,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-18",
-   "last_checked_at": "2026-12-18 14:59 AST"
+   "last_checked_at": "2026-12-18 20:36 AST"
   },
   "9232a6df4f30024d": {
    "store_name": "Mall promotion",
@@ -245,7 +245,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-18",
-   "last_checked_at": "2026-12-18 14:59 AST"
+   "last_checked_at": "2026-12-18 20:36 AST"
   },
   "39638268d5ba745f": {
    "store_name": "Mall promotion",
@@ -283,7 +283,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-18",
-   "last_checked_at": "2026-12-18 14:59 AST"
+   "last_checked_at": "2026-12-18 20:36 AST"
   },
   "b41765aa0f77707d": {
    "store_name": "Mall promotion",
@@ -321,7 +321,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-18",
-   "last_checked_at": "2026-12-18 14:59 AST"
+   "last_checked_at": "2026-12-18 20:36 AST"
   },
   "4b55bc09b1acae73": {
    "store_name": "Mall promotion",
@@ -359,7 +359,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-18",
-   "last_checked_at": "2026-12-18 14:59 AST"
+   "last_checked_at": "2026-12-18 20:36 AST"
   },
   "bfde9fa5e87df317": {
    "store_name": "Carrefour",
@@ -397,7 +397,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-18",
-   "last_checked_at": "2026-12-18 14:59 AST"
+   "last_checked_at": "2026-12-18 20:36 AST"
   },
   "f148102bc4f52b71": {
    "store_name": "Carrefour",
@@ -435,7 +435,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-18",
-   "last_checked_at": "2026-12-18 14:59 AST"
+   "last_checked_at": "2026-12-18 20:36 AST"
   },
   "d3d1ae2c1a14b6f9": {
    "store_name": "Mall promotion",
@@ -473,7 +473,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-18",
-   "last_checked_at": "2026-12-18 14:59 AST"
+   "last_checked_at": "2026-12-18 20:36 AST"
   },
   "990dda28436e9186": {
    "store_name": "Mall promotion",
@@ -511,7 +511,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-18",
-   "last_checked_at": "2026-12-18 14:59 AST"
+   "last_checked_at": "2026-12-18 20:36 AST"
   },
   "46f607e4520da517": {
    "store_name": "Mall promotion",
@@ -549,7 +549,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-18",
-   "last_checked_at": "2026-12-18 14:59 AST"
+   "last_checked_at": "2026-12-18 20:36 AST"
   },
   "c7f71e29e4e06710": {
    "store_name": "Mall promotion",
@@ -587,7 +587,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-18",
-   "last_checked_at": "2026-12-18 14:59 AST"
+   "last_checked_at": "2026-12-18 20:36 AST"
   },
   "5ac0b6cff221cb56": {
    "store_name": "Carrefour",
@@ -625,7 +625,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-18",
-   "last_checked_at": "2026-12-18 14:59 AST"
+   "last_checked_at": "2026-12-18 20:36 AST"
   },
   "7b7bbd1ea1e9a3e8": {
    "store_name": "Mall promotion",
@@ -1354,6 +1354,47 @@
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-18",
    "last_checked_at": "2026-12-18 14:59 AST"
+  },
+  "088583b9029d3f99": {
+   "store_name": "Mall promotion",
+   "title": "Shopping Mall in Doha, Qatar | Place Vendôme Open Now – 10 am to 11:30 am, 1 pm to 12 am Guest Information العربية Loading 0 % SCROLL DOWN A Destination filled with Joy and happine",
+   "title_ar": null,
+   "description": "Shopping Mall in Doha, Qatar | Place Vendôme Open Now – 10 am to 11:30 am, 1 pm to 12 am Guest Information العربية Loading 0 % SCROLL DOWN A Destination filled with Joy and happiness Where time stands still and the world sparkles When Beauty Blossoms Inside Out Luxury for those who define it A Desti",
+   "discount_text": "0 %",
+   "promo_code": null,
+   "price": null,
+   "image": null,
+   "products": [
+    "Shopping Mall",
+    "Doha",
+    "Qatar",
+    "Place",
+    "Open Now"
+   ],
+   "has_terms": false,
+   "category": "Beauty",
+   "subcategory": "Skincare",
+   "tags": [],
+   "category_confidence": 0.9,
+   "needs_review": false,
+   "category_method": "rule",
+   "start_date": null,
+   "end_date": null,
+   "language": "ar",
+   "source_url": "https://www.placevendomeqatar.com/en",
+   "id": "088583b9029d3f99",
+   "mall_id": "place-vendome",
+   "mall_name": "Place Vendôme Qatar",
+   "seen_sources": [
+    "https://www.placevendomeqatar.com/en"
+   ],
+   "origin": "local_extractor",
+   "fingerprint": "296ef12c22861fb4",
+   "locked_fields": [],
+   "verification": "auto_extracted",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "last_checked_at": "2026-12-18 20:36 AST"
   }
  },
  "classifications": {
@@ -1700,6 +1741,14 @@
    "confidence": 0.35,
    "method": "rule",
    "needs_review": true
+  },
+  "aee42d4c1a3c244bb84e": {
+   "category": "Beauty",
+   "subcategory": "Skincare",
+   "tags": [],
+   "confidence": 0.9,
+   "method": "rule",
+   "needs_review": false
   }
  }
 }
