@@ -1,26 +1,21 @@
 {
- "updated": "2026-12-21 17:14 AST",
+ "updated": "2026-12-22 03:03 AST",
  "timezone": "Asia/Qatar",
  "status": [
   {
    "id": "mall-of-qatar",
-   "checked_at": "2026-12-21 17:14 AST",
+   "checked_at": "2026-12-22 03:03 AST",
    "sources": [
     {
      "title": "www.mallofqatar.com.qa/en/whats-new",
      "url": "https://www.mallofqatar.com.qa/en/whats-new",
-     "rendered": false
-    },
-    {
-     "title": "mallofqatar.com.qa/en/events/Gear-Up-Win",
-     "url": "https://mallofqatar.com.qa/en/events/Gear-Up-Win",
      "rendered": false
     }
    ]
   },
   {
    "id": "doha-festival-city",
-   "checked_at": "2026-12-21 17:14 AST",
+   "checked_at": "2026-12-22 03:03 AST",
    "sources": [
     {
      "title": "www.dohafestivalcity.com/home/whats-on/offers",
@@ -31,7 +26,7 @@
   },
   {
    "id": "place-vendome",
-   "checked_at": "2026-12-21 17:14 AST",
+   "checked_at": "2026-12-22 03:03 AST",
    "sources": [
     {
      "title": "www.placevendomeqatar.com/en",
@@ -42,17 +37,17 @@
   },
   {
    "id": "villaggio",
-   "checked_at": "2026-12-21 17:14 AST",
+   "checked_at": "2026-12-22 03:03 AST",
    "sources": []
   },
   {
    "id": "city-center",
-   "checked_at": "2026-12-21 17:14 AST",
+   "checked_at": "2026-12-22 03:03 AST",
    "sources": []
   },
   {
    "id": "ezdan-mall",
-   "checked_at": "2026-12-21 17:14 AST",
+   "checked_at": "2026-12-22 03:03 AST",
    "sources": [
     {
      "title": "gharrafa.ezdanmall.qa/promotions",
@@ -73,12 +68,12 @@
   },
   {
    "id": "lagoona-mall",
-   "checked_at": "2026-12-21 17:14 AST",
+   "checked_at": "2026-12-22 03:03 AST",
    "sources": []
   },
   {
    "id": "tawar-mall",
-   "checked_at": "2026-12-21 17:14 AST",
+   "checked_at": "2026-12-22 03:03 AST",
    "sources": [
     {
      "title": "tawarmall.qa/",
@@ -768,7 +763,7 @@
    "needs_review": false,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-21 06:58 AST",
+   "last_checked_at": "2026-12-22 03:03 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-11-25",
@@ -818,41 +813,6 @@
    "origin": "local_extractor"
   },
   {
-   "id": "a6d70d5c8816ecfa",
-   "mall_id": "mall-of-qatar",
-   "store_name": "Mall promotion",
-   "mall_name": "Mall of Qatar",
-   "title": "Past Events Sales & Offers Mega Sale",
-   "title_ar": null,
-   "description": "Past Events Sales & Offers Mega Sale",
-   "discount_text": null,
-   "promo_code": null,
-   "price": null,
-   "image": null,
-   "products": [
-    "Past Events Sales",
-    "Offers Mega Sale"
-   ],
-   "has_terms": false,
-   "category": "Retail",
-   "subcategory": "Department Store",
-   "tags": [],
-   "category_confidence": 0.35,
-   "needs_review": true,
-   "category_method": "rule",
-   "verification": "auto_extracted",
-   "last_checked_at": "2026-12-11 11:53 AST",
-   "start_date": null,
-   "end_date": null,
-   "first_seen": "2026-12-08",
-   "source_url": "https://www.mallofqatar.com.qa/en/whats-new",
-   "seen_sources": [
-    "https://www.mallofqatar.com.qa/en/whats-new"
-   ],
-   "language": "en",
-   "origin": "local_extractor"
-  },
-  {
    "id": "89672afb9a708c28",
    "mall_id": "mall-of-qatar",
    "store_name": "Mall promotion",
@@ -879,7 +839,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-21 17:14 AST",
+   "last_checked_at": "2026-12-22 03:03 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -917,7 +877,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-21 17:14 AST",
+   "last_checked_at": "2026-12-22 03:03 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -955,7 +915,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-21 17:14 AST",
+   "last_checked_at": "2026-12-22 03:03 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -993,7 +953,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-21 17:14 AST",
+   "last_checked_at": "2026-12-22 03:03 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -1031,7 +991,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-21 17:14 AST",
+   "last_checked_at": "2026-12-22 03:03 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -1069,7 +1029,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-21 17:14 AST",
+   "last_checked_at": "2026-12-22 03:03 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -1107,7 +1067,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-21 17:14 AST",
+   "last_checked_at": "2026-12-22 03:03 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -1145,7 +1105,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-21 17:14 AST",
+   "last_checked_at": "2026-12-22 03:03 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -1294,7 +1254,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-21 17:14 AST",
+   "last_checked_at": "2026-12-22 03:03 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-12",

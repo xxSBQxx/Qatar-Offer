@@ -2,7 +2,7 @@
  "version": 2,
  "pages": {
   "https://www.mallofqatar.com.qa/en/whats-new": {
-   "hash": "f4893e9da909b7d1e1358c74f13b8685d934e62e",
+   "hash": "9618233b52cf5597e554017e1cf65b26e87564c5",
    "offer_ids": [
     "50797c3e817bdf6b",
     "89672afb9a708c28",
@@ -40,9 +40,9 @@
    "offer_ids": []
   },
   "https://www.placevendomeqatar.com/en": {
-   "hash": "07e598919852598b1078e14ed37f302caef7d010",
+   "hash": "aee5b2b058a78172a9cdbd6a498017afe476c428",
    "offer_ids": [
-    "4582288a73e524dd"
+    "4c47c17c9c1a29e4"
    ]
   },
   "http://tawarmall.qa/": {
@@ -662,7 +662,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "last_checked_at": "2026-12-02 04:13 AST"
   },
   "65d4d61cd4846868": {
@@ -701,7 +701,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "last_checked_at": "2026-12-02 04:13 AST"
   },
   "4582288a73e524dd": {
@@ -783,8 +783,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-21",
-   "last_checked_at": "2026-12-21 06:58 AST"
+   "last_seen": "2026-12-22",
+   "last_checked_at": "2026-12-22 03:03 AST"
   },
   "e3a5214c4de9061e": {
    "store_name": "Mall promotion",
@@ -827,44 +827,6 @@
    "last_seen": "2026-12-19",
    "last_checked_at": "2026-12-19 06:52 AST"
   },
-  "a6d70d5c8816ecfa": {
-   "store_name": "Mall promotion",
-   "title": "Past Events Sales & Offers Mega Sale",
-   "title_ar": null,
-   "description": "Past Events Sales & Offers Mega Sale",
-   "discount_text": null,
-   "promo_code": null,
-   "price": null,
-   "image": null,
-   "products": [
-    "Past Events Sales",
-    "Offers Mega Sale"
-   ],
-   "has_terms": false,
-   "category": "Retail",
-   "subcategory": "Department Store",
-   "tags": [],
-   "category_confidence": 0.35,
-   "needs_review": true,
-   "category_method": "rule",
-   "start_date": null,
-   "end_date": null,
-   "language": "en",
-   "source_url": "https://www.mallofqatar.com.qa/en/whats-new",
-   "id": "a6d70d5c8816ecfa",
-   "mall_id": "mall-of-qatar",
-   "mall_name": "Mall of Qatar",
-   "seen_sources": [
-    "https://www.mallofqatar.com.qa/en/whats-new"
-   ],
-   "origin": "local_extractor",
-   "fingerprint": "6fa59400d42f56be",
-   "locked_fields": [],
-   "verification": "auto_extracted",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-11",
-   "last_checked_at": "2026-12-11 11:53 AST"
-  },
   "89672afb9a708c28": {
    "store_name": "Mall promotion",
    "title": "Mega Sale Oct 28 – Oct 31, 2026 Mall of Qatar · 28–31 October 2026 Mega Sale Is Back 20–80% OFF 120+ Brands 4 Days Only Open Until 2:00 AM · Thu & Fri Mega Sale Is Back at Mall of",
@@ -903,8 +865,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
-   "last_checked_at": "2026-12-21 17:14 AST"
+   "last_seen": "2026-12-22",
+   "last_checked_at": "2026-12-22 03:03 AST"
   },
   "99176b60e6b9ffa4": {
    "store_name": "Mall promotion",
@@ -944,8 +906,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
-   "last_checked_at": "2026-12-21 17:14 AST"
+   "last_seen": "2026-12-22",
+   "last_checked_at": "2026-12-22 03:03 AST"
   },
   "c46f0941d653cbeb": {
    "store_name": "Mall promotion",
@@ -985,8 +947,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
-   "last_checked_at": "2026-12-21 17:14 AST"
+   "last_seen": "2026-12-22",
+   "last_checked_at": "2026-12-22 03:03 AST"
   },
   "436b46e97e7003b5": {
    "store_name": "Mall promotion",
@@ -1026,8 +988,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
-   "last_checked_at": "2026-12-21 17:14 AST"
+   "last_seen": "2026-12-22",
+   "last_checked_at": "2026-12-22 03:03 AST"
   },
   "bdc22bd9885b0e98": {
    "store_name": "Mall promotion",
@@ -1067,8 +1029,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
-   "last_checked_at": "2026-12-21 17:14 AST"
+   "last_seen": "2026-12-22",
+   "last_checked_at": "2026-12-22 03:03 AST"
   },
   "4d6b9a5d82480619": {
    "store_name": "Mall promotion",
@@ -1108,8 +1070,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
-   "last_checked_at": "2026-12-21 17:14 AST"
+   "last_seen": "2026-12-22",
+   "last_checked_at": "2026-12-22 03:03 AST"
   },
   "e92046b45934e0df": {
    "store_name": "Mall promotion",
@@ -1149,8 +1111,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
-   "last_checked_at": "2026-12-21 17:14 AST"
+   "last_seen": "2026-12-22",
+   "last_checked_at": "2026-12-22 03:03 AST"
   },
   "0996925c143a3fa7": {
    "store_name": "Mall promotion",
@@ -1190,8 +1152,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-21",
-   "last_checked_at": "2026-12-21 17:14 AST"
+   "last_seen": "2026-12-22",
+   "last_checked_at": "2026-12-22 03:03 AST"
   },
   "2036dbfb7b6722b1": {
    "store_name": "Mall promotion",
@@ -1351,8 +1313,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-21",
-   "last_checked_at": "2026-12-21 17:14 AST"
+   "last_seen": "2026-12-22",
+   "last_checked_at": "2026-12-22 03:03 AST"
   },
   "088583b9029d3f99": {
    "store_name": "Mall promotion",
