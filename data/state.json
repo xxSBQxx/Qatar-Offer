@@ -2,7 +2,7 @@
  "version": 2,
  "pages": {
   "https://www.mallofqatar.com.qa/en/whats-new": {
-   "hash": "16be67ea1e809b12f64d7873625fd52300e901c2",
+   "hash": "738ac618525b4f29c0dc0d5205c118f4229f90d9",
    "offer_ids": [
     "50797c3e817bdf6b",
     "89672afb9a708c28",
@@ -821,7 +821,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-31",
-   "last_checked_at": "2026-12-31 02:44 AST"
+   "last_checked_at": "2026-12-31 08:00 AST"
   },
   "99176b60e6b9ffa4": {
    "store_name": "Mall promotion",
@@ -862,7 +862,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-31",
-   "last_checked_at": "2026-12-31 02:44 AST"
+   "last_checked_at": "2026-12-31 08:00 AST"
   },
   "c46f0941d653cbeb": {
    "store_name": "Mall promotion",
@@ -903,7 +903,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-31",
-   "last_checked_at": "2026-12-31 02:44 AST"
+   "last_checked_at": "2026-12-31 08:00 AST"
   },
   "436b46e97e7003b5": {
    "store_name": "Mall promotion",
@@ -944,7 +944,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-31",
-   "last_checked_at": "2026-12-31 02:44 AST"
+   "last_checked_at": "2026-12-31 08:00 AST"
   },
   "bdc22bd9885b0e98": {
    "store_name": "Mall promotion",
@@ -985,7 +985,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-31",
-   "last_checked_at": "2026-12-31 02:44 AST"
+   "last_checked_at": "2026-12-31 08:00 AST"
   },
   "4d6b9a5d82480619": {
    "store_name": "Mall promotion",
@@ -1026,7 +1026,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-31",
-   "last_checked_at": "2026-12-31 02:44 AST"
+   "last_checked_at": "2026-12-31 08:00 AST"
   },
   "e92046b45934e0df": {
    "store_name": "Mall promotion",
@@ -1146,7 +1146,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-31",
-   "last_checked_at": "2026-12-31 02:44 AST"
+   "last_checked_at": "2026-12-31 08:00 AST"
   },
   "1251d6bc3861c8a7": {
    "store_name": "Mall promotion",
